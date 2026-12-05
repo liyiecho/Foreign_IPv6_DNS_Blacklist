@@ -24171,6 +24171,7 @@
 ||openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net^$dnstype=AAAA
 ||openaicom.imgix.net^$dnstype=AAAA
 ||openaicomproductionae4b.blob.core.windows.net^$dnstype=AAAA
+||openaimerge.com^$dnstype=AAAA
 ||openallweb.com^$dnstype=AAAA
 ||openamt.com^$dnstype=AAAA
 ||openapi-quote.longbridge.cn^$dnstype=AAAA
@@ -26377,6 +26378,7 @@
 ||qgadmin.qatp1.net^$dnstype=AAAA
 ||qgadmin.qcpp1.net^$dnstype=AAAA
 ||qgadmin.qpdp1.net^$dnstype=AAAA
+||qgcmz.com^$dnstype=AAAA
 ||qgirl.com.tw^$dnstype=AAAA
 ||qhigh.com^$dnstype=AAAA
 ||qi-gong.me^$dnstype=AAAA
@@ -28156,6 +28158,7 @@
 ||search.yahoo.co.jp^$dnstype=AAAA
 ||search25.ac.uk^$dnstype=AAAA
 ||searchapi.culture.tw^$dnstype=AAAA
+||searchgpt.com^$dnstype=AAAA
 ||searchlightpictures.com^$dnstype=AAAA
 ||searchtruth.com^$dnstype=AAAA
 ||searx.me^$dnstype=AAAA
@@ -34229,6 +34232,7 @@
 ||waf.ac.uk^$dnstype=AAAA
 ||waffle1999.com^$dnstype=AAAA
 ||wahas.com^$dnstype=AAAA
+||waifulabs.com^$dnstype=AAAA
 ||waigaobu.com^$dnstype=AAAA
 ||waikeung.org^$dnstype=AAAA
 ||wailaike.net^$dnstype=AAAA
@@ -35632,6 +35636,7 @@
 ||xn--r8jwklh769h2mc880dk1o431a.com^$dnstype=AAAA
 ||xn--r8jwklh769hk43amcfoyl3z3a.com^$dnstype=AAAA
 ||xn--sjqr38j.com^$dnstype=AAAA
+||xn--tiq30f9x7a5ym3tz.com^$dnstype=AAAA
 ||xn--tkry91n.com^$dnstype=AAAA
 ||xn--u2u927b.com^$dnstype=AAAA
 ||xn--ubt498knmf.com^$dnstype=AAAA
