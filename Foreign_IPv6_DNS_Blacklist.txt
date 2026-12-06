@@ -6058,6 +6058,9 @@
 ||bybit.biz^$dnstype=AAAA
 ||bybit.cloud^$dnstype=AAAA
 ||bybit.com^$dnstype=AAAA
+||bybit.eu^$dnstype=AAAA
+||bybit.kz^$dnstype=AAAA
+||bybit.org^$dnstype=AAAA
 ||bybitglobal.com^$dnstype=AAAA
 ||bycbe.com^$dnstype=AAAA
 ||bycsi.com^$dnstype=AAAA
@@ -12100,8 +12103,10 @@
 ||fevernet.com^$dnstype=AAAA
 ||ff.im^$dnstype=AAAA
 ||ffacebook.com^$dnstype=AAAA
+||ffbbbdc6d3c353211fe2ba39c9f744cd.com^$dnstype=AAAA
 ||ffc.ac.uk^$dnstype=AAAA
 ||ffddff.com^$dnstype=AAAA
+||ffe390afd658c19dcbf707e0597b846d.de^$dnstype=AAAA
 ||fffdm.com^$dnstype=AAAA
 ||fffff.at^$dnstype=AAAA
 ||fffucked.com^$dnstype=AAAA
@@ -35129,6 +35134,7 @@
 ||wsjplus.com^$dnstype=AAAA
 ||wsjshop.com^$dnstype=AAAA
 ||wsjwine.com^$dnstype=AAAA
+||wsot2022.com^$dnstype=AAAA
 ||wspcr.ac.uk^$dnstype=AAAA
 ||wtbn.org^$dnstype=AAAA
 ||wtc.ac.uk^$dnstype=AAAA
