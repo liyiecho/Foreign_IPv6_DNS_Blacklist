@@ -18818,6 +18818,7 @@
 ||kwcg.ca^$dnstype=AAAA
 ||kwok7.com^$dnstype=AAAA
 ||kwongwah.com.my^$dnstype=AAAA
+||kx139.com^$dnstype=AAAA
 ||kxsw.life^$dnstype=AAAA
 ||kynogon.com^$dnstype=AAAA
 ||kyodo-d.info^$dnstype=AAAA
