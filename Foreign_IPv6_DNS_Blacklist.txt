@@ -4520,6 +4520,7 @@
 ||bili2.cc^$dnstype=AAAA
 ||bili888.com^$dnstype=AAAA
 ||bili999.com^$dnstype=AAAA
+||bilinovel.com^$dnstype=AAAA
 ||biliplus.com^$dnstype=AAAA
 ||biliworld.com^$dnstype=AAAA
 ||bilk.ac.uk^$dnstype=AAAA
@@ -14754,6 +14755,7 @@
 ||haplorrhini.com^$dnstype=AAAA
 ||happ.info^$dnstype=AAAA
 ||happ.su^$dnstype=AAAA
+||happy-vpn.com^$dnstype=AAAA
 ||happymeal.co.nz^$dnstype=AAAA
 ||happymeal.com^$dnstype=AAAA
 ||happymeal.com.au^$dnstype=AAAA
@@ -15759,6 +15761,8 @@
 ||hp-mns.com^$dnstype=AAAA
 ||hp-printing.com^$dnstype=AAAA
 ||hp-webplatform.com^$dnstype=AAAA
+||hp-ww.com^$dnstype=AAAA
+||hp.com^$dnstype=AAAA
 ||hp.company^$dnstype=AAAA
 ||hp.io^$dnstype=AAAA
 ||hp3d.com^$dnstype=AAAA
@@ -15788,6 +15792,7 @@
 ||hpcodewarsbcn.com^$dnstype=AAAA
 ||hpcomputers.com^$dnstype=AAAA
 ||hpcomputerservices.com^$dnstype=AAAA
+||hpconnected.com^$dnstype=AAAA
 ||hpconnected.net^$dnstype=AAAA
 ||hpconnected.org^$dnstype=AAAA
 ||hpconnected.us^$dnstype=AAAA
