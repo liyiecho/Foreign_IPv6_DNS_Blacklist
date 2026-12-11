@@ -6005,6 +6005,7 @@
 ||buycheapbeatsdreuk.com^$dnstype=AAAA
 ||buydrdrebeatbox.com^$dnstype=AAAA
 ||buyfast-paysmart.net^$dnstype=AAAA
+||buygpt.pro^$dnstype=AAAA
 ||buyingfacebooklikes.com^$dnstype=AAAA
 ||buyitnow.com^$dnstype=AAAA
 ||buyitnow.net^$dnstype=AAAA
