@@ -1375,6 +1375,8 @@
 ||aiasahi.jp^$dnstype=AAAA
 ||aib.ac.uk^$dnstype=AAAA
 ||aibaobei.me^$dnstype=AAAA
+||aicode.clients.google.com^$dnstype=AAAA
+||aicode.clients6.google.com^$dnstype=AAAA
 ||aicoin.com^$dnstype=AAAA
 ||aicu.cc^$dnstype=AAAA
 ||aidc.com.tw^$dnstype=AAAA
@@ -1734,7 +1736,9 @@
 ||alivevue.com^$dnstype=AAAA
 ||aljazeera.com^$dnstype=AAAA
 ||aljazeera.net^$dnstype=AAAA
+||alkalicore-pa.clients.google.com^$dnstype=AAAA
 ||alkalicore-pa.clients6.google.com^$dnstype=AAAA
+||alkalimakersuite-pa.clients.google.com^$dnstype=AAAA
 ||alkalimakersuite-pa.clients6.google.com^$dnstype=AAAA
 ||alkasir.com^$dnstype=AAAA
 ||all-sex-links.com^$dnstype=AAAA
@@ -2241,6 +2245,7 @@
 ||antigravity-pa.googleapis.com^$dnstype=AAAA
 ||antigravity.google^$dnstype=AAAA
 ||antigravity.googleapis.com^$dnstype=AAAA
+||antigravity.static.usercontent.goog^$dnstype=AAAA
 ||antiphishing.nl^$dnstype=AAAA
 ||antiphishing.ru^$dnstype=AAAA
 ||antiquity.ac.uk^$dnstype=AAAA
@@ -26553,6 +26558,7 @@
 ||qwant.fr^$dnstype=AAAA
 ||qwant.it^$dnstype=AAAA
 ||qwapi.com^$dnstype=AAAA
+||qwen.com^$dnstype=AAAA
 ||qx.net^$dnstype=AAAA
 ||qxbbs.org^$dnstype=AAAA
 ||qycz.org^$dnstype=AAAA
@@ -34460,6 +34466,7 @@
 ||webcammedellin.co^$dnstype=AAAA
 ||webcams.tv^$dnstype=AAAA
 ||webcamtubexxx.com^$dnstype=AAAA
+||webchannel-alkalimakersuite-pa.clients.google.com^$dnstype=AAAA
 ||webchannel-alkalimakersuite-pa.clients6.google.com^$dnstype=AAAA
 ||webcitation.org^$dnstype=AAAA
 ||webevader.org^$dnstype=AAAA
