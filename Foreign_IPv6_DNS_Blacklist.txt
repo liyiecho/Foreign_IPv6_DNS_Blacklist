@@ -21404,6 +21404,7 @@
 ||mobileview.page^$dnstype=AAAA
 ||mobilevrxxx.com^$dnstype=AAAA
 ||mobileways.de^$dnstype=AAAA
+||mobilism.org^$dnstype=AAAA
 ||mobilitymoodplace.ac.uk^$dnstype=AAAA
 ||mobimon.com.tw^$dnstype=AAAA
 ||mobmyanmar.com^$dnstype=AAAA
@@ -31614,6 +31615,7 @@
 ||timestalks.com^$dnstype=AAAA
 ||timeweb.cloud^$dnstype=AAAA
 ||timeweb.com^$dnstype=AAAA
+||timeweb.org^$dnstype=AAAA
 ||timeweb.tech^$dnstype=AAAA
 ||timewebcloud.kz^$dnstype=AAAA
 ||timi1.me^$dnstype=AAAA
@@ -32279,6 +32281,8 @@
 ||tw.pixtastock.com^$dnstype=AAAA
 ||tw.weibo.com^$dnstype=AAAA
 ||tw01.org^$dnstype=AAAA
+||tw1.ru^$dnstype=AAAA
+||tw1.su^$dnstype=AAAA
 ||tw985.com^$dnstype=AAAA
 ||twaitter.com^$dnstype=AAAA
 ||twapperkeeper.com^$dnstype=AAAA
@@ -32289,6 +32293,7 @@
 ||twbbs.org^$dnstype=AAAA
 ||twbbs.tw^$dnstype=AAAA
 ||twblogger.com^$dnstype=AAAA
+||twc1.net^$dnstype=AAAA
 ||twca.com.tw^$dnstype=AAAA
 ||twcert.org.tw^$dnstype=AAAA
 ||twcomix.com^$dnstype=AAAA
@@ -32805,6 +32810,7 @@
 ||understanding-inequalities.ac.uk^$dnstype=AAAA
 ||understandingsociety.ac.uk^$dnstype=AAAA
 ||underwoodammo.com^$dnstype=AAAA
+||undetectable.ai^$dnstype=AAAA
 ||unext-info.jp^$dnstype=AAAA
 ||unext.co.jp^$dnstype=AAAA
 ||unext.jp^$dnstype=AAAA
@@ -34528,6 +34534,7 @@
 ||websitepulse.com^$dnstype=AAAA
 ||websnapr.com^$dnstype=AAAA
 ||webster.ac.uk^$dnstype=AAAA
+||webtm.ru^$dnstype=AAAA
 ||webtoons.com^$dnstype=AAAA
 ||webtoonscorp.com^$dnstype=AAAA
 ||webtype.com^$dnstype=AAAA
@@ -36477,6 +36484,7 @@
 ||youtrack.cloud^$dnstype=AAAA
 ||youtrannytube.com^$dnstype=AAAA
 ||youtu.be^$dnstype=AAAA
+||youtube-3rd-party.com^$dnstype=AAAA
 ||youtube-nocookie.com^$dnstype=AAAA
 ||youtube.ae^$dnstype=AAAA
 ||youtube.al^$dnstype=AAAA
