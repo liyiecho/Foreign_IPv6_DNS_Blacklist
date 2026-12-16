@@ -1660,6 +1660,7 @@
 ||alexlur.org^$dnstype=AAAA
 ||alfa.me^$dnstype=AAAA
 ||alfabank.ru^$dnstype=AAAA
+||alfabank.sale^$dnstype=AAAA
 ||alfabank.st^$dnstype=AAAA
 ||alfadirect.ru^$dnstype=AAAA
 ||alfera.com.hk^$dnstype=AAAA
@@ -2833,6 +2834,7 @@
 ||argo-bdp.com^$dnstype=AAAA
 ||argotunnel.com^$dnstype=AAAA
 ||argyllcollege.ac.uk^$dnstype=AAAA
+||arhivach.ng^$dnstype=AAAA
 ||aria.ms^$dnstype=AAAA
 ||ariadne.ac.uk^$dnstype=AAAA
 ||aricd.ac.uk^$dnstype=AAAA
@@ -30629,6 +30631,7 @@
 ||t-ofp.ru^$dnstype=AAAA
 ||t-pulse.ru^$dnstype=AAAA
 ||t-splines.com^$dnstype=AAAA
+||t-static-wv.ru^$dnstype=AAAA
 ||t-static.ru^$dnstype=AAAA
 ||t-stekovka.ru^$dnstype=AAAA
 ||t-tech.dev^$dnstype=AAAA
@@ -30807,6 +30810,7 @@
 ||taylorfrancis.com^$dnstype=AAAA
 ||tb-esim.ru^$dnstype=AAAA
 ||tb.pro^$dnstype=AAAA
+||tb.ru^$dnstype=AAAA
 ||tbank-online.com^$dnstype=AAAA
 ||tbank.ru^$dnstype=AAAA
 ||tbcollege.org^$dnstype=AAAA
@@ -33858,6 +33862,7 @@
 ||vnanchoi.ca^$dnstype=AAAA
 ||vnet.link^$dnstype=AAAA
 ||vnware.net^$dnstype=AAAA
+||vo.live^$dnstype=AAAA
 ||voa-11.akacast.akamaistream.net^$dnstype=AAAA
 ||voa.gov^$dnstype=AAAA
 ||voa.mobi^$dnstype=AAAA
@@ -35518,7 +35523,6 @@
 ||xiaoou.io^$dnstype=AAAA
 ||xiaoou.tv^$dnstype=AAAA
 ||xiaoshuobb.life^$dnstype=AAAA
-||xiaoxue.iis.sinica.edu.tw^$dnstype=AAAA
 ||xiaoyaoge.xyz^$dnstype=AAAA
 ||xiaxiaoqiang.net^$dnstype=AAAA
 ||xicons.org^$dnstype=AAAA
