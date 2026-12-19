@@ -17497,6 +17497,7 @@
 ||itools.info^$dnstype=AAAA
 ||itrace.ac.uk^$dnstype=AAAA
 ||itripto.com^$dnstype=AAAA
+||itsacg.com^$dnstype=AAAA
 ||itsaol.com^$dnstype=AAAA
 ||itsbetterwhenyouwinit.com^$dnstype=AAAA
 ||itsfuck.com^$dnstype=AAAA
