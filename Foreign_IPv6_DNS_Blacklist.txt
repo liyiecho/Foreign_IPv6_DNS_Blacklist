@@ -5439,6 +5439,7 @@
 ||bolehvpn.net^$dnstype=AAAA
 ||bollywoodlife.com^$dnstype=AAAA
 ||bolt.ac.uk^$dnstype=AAAA
+||bolt.new^$dnstype=AAAA
 ||boltdns.net^$dnstype=AAAA
 ||bolton-college.ac.uk^$dnstype=AAAA
 ||bolton-community-college.ac.uk^$dnstype=AAAA
@@ -14228,6 +14229,8 @@
 ||gopivotal.net^$dnstype=AAAA
 ||goporngate.com^$dnstype=AAAA
 ||goproxing.net^$dnstype=AAAA
+||goq.co.jp^$dnstype=AAAA
+||goqsystem.com^$dnstype=AAAA
 ||goragay.com^$dnstype=AAAA
 ||gordonmoore.com^$dnstype=AAAA
 ||goreforum.com^$dnstype=AAAA
@@ -19528,6 +19531,9 @@
 ||loucoll.ac.uk^$dnstype=AAAA
 ||loughborough.ac.uk^$dnstype=AAAA
 ||louisvuitton.com^$dnstype=AAAA
+||lovable.app^$dnstype=AAAA
+||lovable.dev^$dnstype=AAAA
+||lovableproject.com^$dnstype=AAAA
 ||love-sextoys.co.uk^$dnstype=AAAA
 ||love4porn.com^$dnstype=AAAA
 ||love6.tv^$dnstype=AAAA
@@ -28343,6 +28349,7 @@
 ||sh-xuxingda.com^$dnstype=AAAA
 ||sh83.xyz^$dnstype=AAAA
 ||shadbase.com^$dnstype=AAAA
+||shadcn.com^$dnstype=AAAA
 ||shadeyouvpn.com^$dnstype=AAAA
 ||shadow.ma^$dnstype=AAAA
 ||shadowcomplex.com^$dnstype=AAAA
@@ -31912,6 +31919,7 @@
 ||turbogvideos.com^$dnstype=AAAA
 ||turbohide.com^$dnstype=AAAA
 ||turbopages.org^$dnstype=AAAA
+||turborepo.dev^$dnstype=AAAA
 ||turborepo.org^$dnstype=AAAA
 ||turbotax.com^$dnstype=AAAA
 ||turbotwitter.com^$dnstype=AAAA
@@ -32793,6 +32801,9 @@
 ||v.ps^$dnstype=AAAA
 ||v.recipes^$dnstype=AAAA
 ||v.roucdn^$dnstype=AAAA
+||v0.app^$dnstype=AAAA
+||v0.com^$dnstype=AAAA
+||v0.dev^$dnstype=AAAA
 ||v2.help^$dnstype=AAAA
 ||v2.hysteria.network^$dnstype=AAAA
 ||v2board.com^$dnstype=AAAA
@@ -32990,7 +33001,9 @@
 ||vepornhd.club^$dnstype=AAAA
 ||veporno.net^$dnstype=AAAA
 ||vercel-dns.com^$dnstype=AAAA
+||vercel-insights.com^$dnstype=AAAA
 ||vercel-status.com^$dnstype=AAAA
+||vercel-storage.com^$dnstype=AAAA
 ||vercel.app^$dnstype=AAAA
 ||vercel.blog^$dnstype=AAAA
 ||vercel.dev^$dnstype=AAAA
