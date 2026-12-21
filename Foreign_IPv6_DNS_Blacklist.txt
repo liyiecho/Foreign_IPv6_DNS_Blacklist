@@ -2807,6 +2807,7 @@
 ||arauc.br^$dnstype=AAAA
 ||arc.ac.uk^$dnstype=AAAA
 ||arcadewank.com^$dnstype=AAAA
+||arcane.com^$dnstype=AAAA
 ||arcgis.com^$dnstype=AAAA
 ||arcgisonline.com^$dnstype=AAAA
 ||archaeologydataservice.ac.uk^$dnstype=AAAA
@@ -3681,6 +3682,7 @@
 ||bandcamp.com^$dnstype=AAAA
 ||bandgirlz.com^$dnstype=AAAA
 ||bandisoft.com^$dnstype=AAAA
+||bandletale.com^$dnstype=AAAA
 ||bandp.ac.uk^$dnstype=AAAA
 ||bandpage.com^$dnstype=AAAA
 ||bandpcoll.ac.uk^$dnstype=AAAA
@@ -3919,7 +3921,9 @@
 ||beanfun.com^$dnstype=AAAA
 ||bearteach.com^$dnstype=AAAA
 ||beascoremodel.com^$dnstype=AAAA
+||beastgames.com^$dnstype=AAAA
 ||beastiegals.com^$dnstype=AAAA
+||beastphilanthropy.org^$dnstype=AAAA
 ||beastysexlinks.com^$dnstype=AAAA
 ||beastythumbs.com^$dnstype=AAAA
 ||beatbd.com^$dnstype=AAAA
@@ -7922,6 +7926,7 @@
 ||compass-system.com^$dnstype=AAAA
 ||compass-systems.com^$dnstype=AAAA
 ||compass.is^$dnstype=AAAA
+||competetft.com^$dnstype=AAAA
 ||competitionpolicy.ac.uk^$dnstype=AAAA
 ||compileheart.com^$dnstype=AAAA
 ||complex.ac.uk^$dnstype=AAAA
@@ -10730,6 +10735,7 @@
 ||emc.com^$dnstype=AAAA
 ||emcs.org^$dnstype=AAAA
 ||eme.ac.uk^$dnstype=AAAA
+||emea-competitiveops.com^$dnstype=AAAA
 ||emec.ac.uk^$dnstype=AAAA
 ||emedlab.ac.uk^$dnstype=AAAA
 ||emergingsolutions.com^$dnstype=AAAA
@@ -11953,6 +11959,7 @@
 ||feacbooke.com^$dnstype=AAAA
 ||feacebook.com^$dnstype=AAAA
 ||feanonlinear.com^$dnstype=AAAA
+||feastables.com^$dnstype=AAAA
 ||featurecam.com^$dnstype=AAAA
 ||fecbbok.com^$dnstype=AAAA
 ||fecbooc.com^$dnstype=AAAA
@@ -15193,6 +15200,7 @@
 ||hexdocs.pm^$dnstype=AAAA
 ||hexieshe.com^$dnstype=AAAA
 ||hexieshe.xyz^$dnstype=AAAA
+||hextechmayhem.com^$dnstype=AAAA
 ||hexxeh.net^$dnstype=AAAA
 ||hey.boo^$dnstype=AAAA
 ||heydoga.com^$dnstype=AAAA
@@ -18567,6 +18575,7 @@
 ||kktv.me^$dnstype=AAAA
 ||kl.ac.uk^$dnstype=AAAA
 ||klik.me^$dnstype=AAAA
+||kling.ai^$dnstype=AAAA
 ||klip.me^$dnstype=AAAA
 ||kmc-av.com^$dnstype=AAAA
 ||kmc.ac.uk^$dnstype=AAAA
@@ -19672,6 +19681,7 @@
 ||luminateeducationgroup.ac.uk^$dnstype=AAAA
 ||luminategroup.ac.uk^$dnstype=AAAA
 ||luminews.my^$dnstype=AAAA
+||lunchly.com^$dnstype=AAAA
 ||lunchwithpype.com^$dnstype=AAAA
 ||luoli.info^$dnstype=AAAA
 ||luotihg-tv.buzz^$dnstype=AAAA
@@ -21638,6 +21648,9 @@
 ||mray.club^$dnstype=AAAA
 ||mrbasic.com^$dnstype=AAAA
 ||mrbdsm.com^$dnstype=AAAA
+||mrbeast.store^$dnstype=AAAA
+||mrbeastburger.com^$dnstype=AAAA
+||mrbeastjobs.com^$dnstype=AAAA
 ||mrbonus.com^$dnstype=AAAA
 ||mrc.ac.uk^$dnstype=AAAA
 ||mrchewsasianbeaver.com^$dnstype=AAAA
@@ -25205,6 +25218,8 @@
 ||playporngame.com^$dnstype=AAAA
 ||playporngames.com^$dnstype=AAAA
 ||playpornogames.com^$dnstype=AAAA
+||playriftbound.com^$dnstype=AAAA
+||playruneterra.com^$dnstype=AAAA
 ||plays.com.tw^$dnstype=AAAA
 ||playsexgames.xxx^$dnstype=AAAA
 ||playsexygame.com^$dnstype=AAAA
@@ -26613,6 +26628,7 @@
 ||rcukssc.ac.uk^$dnstype=AAAA
 ||rcvs.ac.uk^$dnstype=AAAA
 ||rd.com^$dnstype=AAAA
+||rdatasrv.net^$dnstype=AAAA
 ||rdb.ru^$dnstype=AAAA
 ||rdf.ac.uk^$dnstype=AAAA
 ||rdg.ac.uk^$dnstype=AAAA
@@ -26959,6 +26975,7 @@
 ||rfi.ac.uk^$dnstype=AAAA
 ||rfi.fr^$dnstype=AAAA
 ||rfi.my^$dnstype=AAAA
+||rgmerch.io^$dnstype=AAAA
 ||rgo.ac.uk^$dnstype=AAAA
 ||rgpub.io^$dnstype=AAAA
 ||rgu.ac.uk^$dnstype=AAAA
@@ -27000,19 +27017,25 @@
 ||rink.hockeyapp.net^$dnstype=AAAA
 ||rinvdh7.xyz^$dnstype=AAAA
 ||riot-games.com^$dnstype=AAAA
+||riot-store.co.kr^$dnstype=AAAA
 ||riot.com^$dnstype=AAAA
 ||riot.im^$dnstype=AAAA
 ||riot.net^$dnstype=AAAA
+||riotcdn.com^$dnstype=AAAA
 ||riotcdn.net^$dnstype=AAAA
+||riotesports.com^$dnstype=AAAA
+||riotesportsdata.com^$dnstype=AAAA
 ||riotforgegames.com^$dnstype=AAAA
 ||riotgames.co.kr^$dnstype=AAAA
 ||riotgames.com^$dnstype=AAAA
 ||riotgames.info^$dnstype=AAAA
+||riotgames.io^$dnstype=AAAA
 ||riotgames.jp^$dnstype=AAAA
 ||riotgames.net^$dnstype=AAAA
 ||riotgames.tv^$dnstype=AAAA
 ||riotpin.com^$dnstype=AAAA
 ||riotpoints.com^$dnstype=AAAA
+||riotsports.com^$dnstype=AAAA
 ||ripe.net^$dnstype=AAAA
 ||ripon-cuddesdon.ac.uk^$dnstype=AAAA
 ||ripple.com^$dnstype=AAAA
@@ -29123,6 +29146,7 @@
 ||sonematic.net^$dnstype=AAAA
 ||sonemic.com^$dnstype=AAAA
 ||songjianjun.com^$dnstype=AAAA
+||songofnunu.com^$dnstype=AAAA
 ||sonicbbs.cc^$dnstype=AAAA
 ||sonidodelaesperanza.org^$dnstype=AAAA
 ||sonorousporn.com^$dnstype=AAAA
@@ -30606,6 +30630,7 @@
 ||teachmyass.com^$dnstype=AAAA
 ||teachparentstech.org^$dnstype=AAAA
 ||teamamericany.com^$dnstype=AAAA
+||teamfighttactics.com^$dnstype=AAAA
 ||teamneedforspeed.com^$dnstype=AAAA
 ||teamorouter.com^$dnstype=AAAA
 ||teamskeet.com^$dnstype=AAAA
@@ -30725,6 +30750,7 @@
 ||tellapart.com^$dnstype=AAAA
 ||tellme.pw^$dnstype=AAAA
 ||tellmewhygame.com^$dnstype=AAAA
+||tellstones.com^$dnstype=AAAA
 ||tellusgb.ac.uk^$dnstype=AAAA
 ||telri.ac.uk^$dnstype=AAAA
 ||temenos.ac.uk^$dnstype=AAAA
@@ -30969,6 +30995,7 @@
 ||theletterspage.ac.uk^$dnstype=AAAA
 ||thelittleslush.com^$dnstype=AAAA
 ||thelondonknowledgelab.ac.uk^$dnstype=AAAA
+||themageseeker.com^$dnstype=AAAA
 ||theman.in^$dnstype=AAAA
 ||themanchestercollege.ac.uk^$dnstype=AAAA
 ||themarvelexperiencetour.com^$dnstype=AAAA
@@ -30978,6 +31005,7 @@
 ||themessengeradelaide.com.au^$dnstype=AAAA
 ||themilfmovies.com^$dnstype=AAAA
 ||themis.ac.uk^$dnstype=AAAA
+||themostdangerousgames.com^$dnstype=AAAA
 ||themoviedb.org^$dnstype=AAAA
 ||thenationalpulse.com^$dnstype=AAAA
 ||thenewgirlspooping.com^$dnstype=AAAA
@@ -31156,6 +31184,7 @@
 ||thywords.com^$dnstype=AAAA
 ||thywords.com.tw^$dnstype=AAAA
 ||thz7.net^$dnstype=AAAA
+||thzu.cc^$dnstype=AAAA
 ||tiananmenduizhi.com^$dnstype=AAAA
 ||tiananmenmother.org^$dnstype=AAAA
 ||tiananmenuniv.com^$dnstype=AAAA
@@ -32832,6 +32861,7 @@
 ||vagrantup.com^$dnstype=AAAA
 ||valeursactuelles.com^$dnstype=AAAA
 ||valor.com.br^$dnstype=AAAA
+||valorantesports.com^$dnstype=AAAA
 ||valorantinfo.com^$dnstype=AAAA
 ||valoreconomico.com.br^$dnstype=AAAA
 ||valorinveste.com^$dnstype=AAAA
@@ -34525,6 +34555,7 @@
 ||wildeberris.ru^$dnstype=AAAA
 ||wildfanny.com^$dnstype=AAAA
 ||wildfreevideos.com^$dnstype=AAAA
+||wildriftesports.com^$dnstype=AAAA
 ||wildxxxhardcore.com^$dnstype=AAAA
 ||wiliberes.ru^$dnstype=AAAA
 ||willberiess.ru^$dnstype=AAAA
