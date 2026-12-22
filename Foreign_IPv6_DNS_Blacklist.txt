@@ -33626,6 +33626,7 @@
 ||voila.ac.uk^$dnstype=AAAA
 ||vokevr.com^$dnstype=AAAA
 ||vol.moe^$dnstype=AAAA
+||volna.top^$dnstype=AAAA
 ||volstudy.ac.uk^$dnstype=AAAA
 ||volvo-truck.nl^$dnstype=AAAA
 ||volvo.ca^$dnstype=AAAA
