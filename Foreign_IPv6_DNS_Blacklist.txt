@@ -35052,6 +35052,7 @@
 ||xchina.co^$dnstype=AAAA
 ||xchina.fun^$dnstype=AAAA
 ||xcity.jp^$dnstype=AAAA
+||xclient.info^$dnstype=AAAA
 ||xcritic.com^$dnstype=AAAA
 ||xcum.com^$dnstype=AAAA
 ||xda-cdn.com^$dnstype=AAAA
