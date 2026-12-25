@@ -4599,6 +4599,7 @@
 ||binance.vision^$dnstype=AAAA
 ||binanceapi.com^$dnstype=AAAA
 ||binancecnt.com^$dnstype=AAAA
+||binancefuture.com^$dnstype=AAAA
 ||binanceru.net^$dnstype=AAAA
 ||binancezh.be^$dnstype=AAAA
 ||binancezh.biz^$dnstype=AAAA
@@ -9001,6 +9002,7 @@
 ||delltechnologies.com^$dnstype=AAAA
 ||delltechnologiescapital.com^$dnstype=AAAA
 ||delltechnologiesworld.com^$dnstype=AAAA
+||delta-dubbing.online^$dnstype=AAAA
 ||deltacredit.ru^$dnstype=AAAA
 ||deluxe.com.hk^$dnstype=AAAA
 ||delvenetworks.com^$dnstype=AAAA
@@ -26780,6 +26782,7 @@
 ||redditspace.com^$dnstype=AAAA
 ||redditstatic.com^$dnstype=AAAA
 ||redditstatus.com^$dnstype=AAAA
+||reddituploads.com^$dnstype=AAAA
 ||redfaptube.com^$dnstype=AAAA
 ||redgifs.com^$dnstype=AAAA
 ||redhat.com^$dnstype=AAAA
@@ -33030,6 +33033,7 @@
 ||veporn.com^$dnstype=AAAA
 ||vepornhd.club^$dnstype=AAAA
 ||veporno.net^$dnstype=AAAA
+||vercel-analytics.com^$dnstype=AAAA
 ||vercel-dns.com^$dnstype=AAAA
 ||vercel-insights.com^$dnstype=AAAA
 ||vercel-status.com^$dnstype=AAAA
@@ -33038,6 +33042,7 @@
 ||vercel.blog^$dnstype=AAAA
 ||vercel.dev^$dnstype=AAAA
 ||vercel.events^$dnstype=AAAA
+||vercel.link^$dnstype=AAAA
 ||vercel.live^$dnstype=AAAA
 ||vercel.pub^$dnstype=AAAA
 ||vercel.sh^$dnstype=AAAA
