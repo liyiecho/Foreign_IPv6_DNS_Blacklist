@@ -34264,6 +34264,7 @@
 ||weldberres.ru^$dnstype=AAAA
 ||weldberric.ru^$dnstype=AAAA
 ||welfareconditionality.ac.uk^$dnstype=AAAA
+||welib.gl^$dnstype=AAAA
 ||well.ac.uk^$dnstype=AAAA
 ||wellbeing.ac.uk^$dnstype=AAAA
 ||wellberes.ru^$dnstype=AAAA
