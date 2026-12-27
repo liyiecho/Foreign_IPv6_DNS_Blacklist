@@ -2228,6 +2228,7 @@
 ||anniesland-fe.ac.uk^$dnstype=AAAA
 ||anniesland.ac.uk^$dnstype=AAAA
 ||annstores.net^$dnstype=AAAA
+||anntw.com^$dnstype=AAAA
 ||annualpelvicexam.com^$dnstype=AAAA
 ||anobii.com^$dnstype=AAAA
 ||anon-v.com^$dnstype=AAAA
@@ -5948,6 +5949,7 @@
 ||bunny.net^$dnstype=AAAA
 ||bunnycdn.com^$dnstype=AAAA
 ||bunnylust.com^$dnstype=AAAA
+||bunshun.jp^$dnstype=AAAA
 ||burningcamel.com^$dnstype=AAAA
 ||burnley.ac.uk^$dnstype=AAAA
 ||burstly.net^$dnstype=AAAA
@@ -7020,9 +7022,11 @@
 ||chi-med.ac.uk^$dnstype=AAAA
 ||chi.ac.uk^$dnstype=AAAA
 ||chialumni.ac.uk^$dnstype=AAAA
+||chiangraitimes.com^$dnstype=AAAA
 ||chianxv.buzz^$dnstype=AAAA
 ||chibabank.co.jp^$dnstype=AAAA
 ||chibakogyo-bank.co.jp^$dnstype=AAAA
+||chibanippo.co.jp^$dnstype=AAAA
 ||chicagolandbmw.com^$dnstype=AAAA
 ||chicagoncmtv.com^$dnstype=AAAA
 ||chichester.ac.uk^$dnstype=AAAA
@@ -7194,6 +7198,7 @@
 ||chubold.com^$dnstype=AAAA
 ||chubun.com^$dnstype=AAAA
 ||chugd.ac.uk^$dnstype=AAAA
+||chugoku-np.co.jp^$dnstype=AAAA
 ||chugokubank.co.jp^$dnstype=AAAA
 ||chuls.ac.uk^$dnstype=AAAA
 ||chuneo.xyz^$dnstype=AAAA
@@ -7592,6 +7597,7 @@
 ||cnet.com^$dnstype=AAAA
 ||cnet.de^$dnstype=AAAA
 ||cnetfrance.fr^$dnstype=AAAA
+||cnews.com.tw^$dnstype=AAAA
 ||cnineu.com^$dnstype=AAAA
 ||cnivogue.com.au^$dnstype=AAAA
 ||cnix-gov-cn.com^$dnstype=AAAA
@@ -9189,6 +9195,7 @@
 ||diamantewebcam.com^$dnstype=AAAA
 ||diamm.ac.uk^$dnstype=AAAA
 ||diamond.ac.uk^$dnstype=AAAA
+||diamond.jp^$dnstype=AAAA
 ||diamondgirls.co.uk^$dnstype=AAAA
 ||diamondgirlstudio.com^$dnstype=AAAA
 ||dianapost.com^$dnstype=AAAA
@@ -14507,6 +14514,7 @@
 ||gumtree.sg^$dnstype=AAAA
 ||gun-world.net^$dnstype=AAAA
 ||gunmabank.co.jp^$dnstype=AAAA
+||gunosy.com^$dnstype=AAAA
 ||gunsamerica.com^$dnstype=AAAA
 ||gunsandammo.com^$dnstype=AAAA
 ||guo.media^$dnstype=AAAA
@@ -15450,6 +15458,7 @@
 ||hogarth.ac.uk^$dnstype=AAAA
 ||hoge.7jp.info^$dnstype=AAAA
 ||hojemacau.com.mo^$dnstype=AAAA
+||hokkaido-np.co.jp^$dnstype=AAAA
 ||hokkoku.co.jp^$dnstype=AAAA
 ||hokuetsubank.co.jp^$dnstype=AAAA
 ||hokutobank.co.jp^$dnstype=AAAA
@@ -16116,6 +16125,7 @@
 ||i-cablecomm.com^$dnstype=AAAA
 ||i-centralwm.ac.uk^$dnstype=AAAA
 ||i-lab.ac.uk^$dnstype=AAAA
+||i-meihua.com^$dnstype=AAAA
 ||i-mobile.co.jp^$dnstype=AAAA
 ||i-o-u.info^$dnstype=AAAA
 ||i-part.com.tw^$dnstype=AAAA
@@ -17447,6 +17457,7 @@
 ||ism.ac.uk^$dnstype=AAAA
 ||ismaelan.com^$dnstype=AAAA
 ||ismalltits.com^$dnstype=AAAA
+||ismedia.jp^$dnstype=AAAA
 ||ismg.ac.uk^$dnstype=AAAA
 ||ismprofessional.net^$dnstype=AAAA
 ||isnbank.ru^$dnstype=AAAA
@@ -17600,6 +17611,7 @@
 ||izles.net^$dnstype=AAAA
 ||izlesem.org^$dnstype=AAAA
 ||izmirautodeskegitimleri.com^$dnstype=AAAA
+||j-cast.com^$dnstype=AAAA
 ||j.mp^$dnstype=AAAA
 ||j2objc.org^$dnstype=AAAA
 ||jabcomix.com^$dnstype=AAAA
@@ -17828,6 +17840,7 @@
 ||jb.gg^$dnstype=AAAA
 ||jb22.lol^$dnstype=AAAA
 ||jbe-platform.com^$dnstype=AAAA
+||jbpress.ismedia.jp^$dnstype=AAAA
 ||jbtalks.cc^$dnstype=AAAA
 ||jbtalks.com^$dnstype=AAAA
 ||jbtalks.my^$dnstype=AAAA
@@ -18241,6 +18254,7 @@
 ||kagyunews.com.hk^$dnstype=AAAA
 ||kagyuoffice.org^$dnstype=AAAA
 ||kagyuoffice.org.tw^$dnstype=AAAA
+||kaigpt.ai^$dnstype=AAAA
 ||kaipoke.jp^$dnstype=AAAA
 ||kairakudoujin.net^$dnstype=AAAA
 ||kaiyuan.de^$dnstype=AAAA
@@ -18277,6 +18291,7 @@
 ||kamkombank.ru^$dnstype=AAAA
 ||kampalaexclusiveescorts.com^$dnstype=AAAA
 ||kanald.com.tr^$dnstype=AAAA
+||kanaloco.jp^$dnstype=AAAA
 ||kanav.info^$dnstype=AAAA
 ||kangye.org^$dnstype=AAAA
 ||kankan.today^$dnstype=AAAA
@@ -18730,6 +18745,7 @@
 ||kyodonews.net^$dnstype=AAAA
 ||kyofun.com^$dnstype=AAAA
 ||kyohk.net^$dnstype=AAAA
+||kyoto-np.co.jp^$dnstype=AAAA
 ||kyotobank.co.jp^$dnstype=AAAA
 ||kyoyue.com^$dnstype=AAAA
 ||kyurem.com^$dnstype=AAAA
@@ -19312,6 +19328,7 @@
 ||livecoin.net^$dnstype=AAAA
 ||livedoor.biz^$dnstype=AAAA
 ||livedoor.blog^$dnstype=AAAA
+||livedoor.com^$dnstype=AAAA
 ||livedoor.jp^$dnstype=AAAA
 ||livefilestore.com^$dnstype=AAAA
 ||livehdcams.com^$dnstype=AAAA
@@ -22645,8 +22662,10 @@
 ||news.co.uk^$dnstype=AAAA
 ||news.com.au^$dnstype=AAAA
 ||news.ebc.net.tw^$dnstype=AAAA
+||news.livedoor.com^$dnstype=AAAA
 ||news.mt.co.kr^$dnstype=AAAA
 ||news.net.au^$dnstype=AAAA
+||news.ntv.co.jp^$dnstype=AAAA
 ||news.seehua.com^$dnstype=AAAA
 ||news.tvbs.com.tw^$dnstype=AAAA
 ||news.ycombinator.com^$dnstype=AAAA
@@ -22669,6 +22688,7 @@
 ||newscorpaustralia.com^$dnstype=AAAA
 ||newsdetox.ca^$dnstype=AAAA
 ||newsdh.com^$dnstype=AAAA
+||newsdig.tbs.co.jp^$dnstype=AAAA
 ||newsensations.com^$dnstype=AAAA
 ||newsextv.com^$dnstype=AAAA
 ||newsexwap.com^$dnstype=AAAA
@@ -22685,6 +22705,7 @@
 ||newsmaxtv.com^$dnstype=AAAA
 ||newsnowfox.com^$dnstype=AAAA
 ||newspeak.cc^$dnstype=AAAA
+||newspicks.com^$dnstype=AAAA
 ||newsprestigenetwork.com.au^$dnstype=AAAA
 ||newsprinters.co.uk^$dnstype=AAAA
 ||newssyndication.com^$dnstype=AAAA
@@ -22853,6 +22874,7 @@
 ||nict.jp^$dnstype=AAAA
 ||niees.ac.uk^$dnstype=AAAA
 ||niesr.ac.uk^$dnstype=AAAA
+||nifty.com^$dnstype=AAAA
 ||nighost.org^$dnstype=AAAA
 ||night.livedoor.biz^$dnstype=AAAA
 ||nightclub.eu^$dnstype=AAAA
@@ -23075,6 +23097,7 @@
 ||nipbank.ru^$dnstype=AAAA
 ||niran.ac.uk^$dnstype=AAAA
 ||nirsoft.net^$dnstype=AAAA
+||nishinippon.co.jp^$dnstype=AAAA
 ||nishinipponbank.co.jp^$dnstype=AAAA
 ||nismod.ac.uk^$dnstype=AAAA
 ||nist.gov^$dnstype=AAAA
@@ -25112,6 +25135,7 @@
 ||pinterest.vn^$dnstype=AAAA
 ||pinterestmail.com^$dnstype=AAAA
 ||pintool.com^$dnstype=AAAA
+||pinview.com.tw^$dnstype=AAAA
 ||pion.ac.uk^$dnstype=AAAA
 ||pionex.com^$dnstype=AAAA
 ||pipebots.ac.uk^$dnstype=AAAA
@@ -25861,6 +25885,7 @@
 ||presentdangerchina.org^$dnstype=AAAA
 ||presidencylondoncollege.ac.uk^$dnstype=AAAA
 ||president.ir^$dnstype=AAAA
+||president.jp^$dnstype=AAAA
 ||presidentlee.tw^$dnstype=AAAA
 ||press.vin^$dnstype=AAAA
 ||pressreader.com^$dnstype=AAAA
@@ -28908,6 +28933,7 @@
 ||sloan.ac.uk^$dnstype=AAAA
 ||slobodnaevropa.mk^$dnstype=AAAA
 ||slotbitches.com^$dnstype=AAAA
+||slownews.com^$dnstype=AAAA
 ||slsa.ac.uk^$dnstype=AAAA
 ||slss.ac.uk^$dnstype=AAAA
 ||slt-cdt.ac.uk^$dnstype=AAAA
@@ -28945,6 +28971,7 @@
 ||smartline.com.au^$dnstype=AAAA
 ||smartmailcloud.com^$dnstype=AAAA
 ||smartnastran.com^$dnstype=AAAA
+||smartnews.com^$dnstype=AAAA
 ||smartone.com^$dnstype=AAAA
 ||smartoneholdings.com^$dnstype=AAAA
 ||smartonerobotics.com^$dnstype=AAAA
@@ -30472,6 +30499,7 @@
 ||taiwanplus.com^$dnstype=AAAA
 ||taiwansex.tw^$dnstype=AAAA
 ||taiwanstay.net.tw^$dnstype=AAAA
+||taiwantimes.com.tw^$dnstype=AAAA
 ||taiwantoday.tw^$dnstype=AAAA
 ||taiwantp.net^$dnstype=AAAA
 ||taiwantt.org.tw^$dnstype=AAAA
@@ -30545,6 +30573,7 @@
 ||targetimg1.com^$dnstype=AAAA
 ||tarkov.com^$dnstype=AAAA
 ||tarn.ac.uk^$dnstype=AAAA
+||taronews.tw^$dnstype=AAAA
 ||tarr.uspto.gov^$dnstype=AAAA
 ||tasc.ac.uk^$dnstype=AAAA
 ||tascn.com.au^$dnstype=AAAA
@@ -30860,8 +30889,11 @@
 ||thaicherry.com^$dnstype=AAAA
 ||thaichix.com^$dnstype=AAAA
 ||thaicuties.com^$dnstype=AAAA
+||thaiexaminer.com^$dnstype=AAAA
 ||thaigirls.net^$dnstype=AAAA
 ||thaigirls100.net^$dnstype=AAAA
+||thaipbsworld.com^$dnstype=AAAA
+||thaipublica.org^$dnstype=AAAA
 ||thamesgatewaycollege.ac.uk^$dnstype=AAAA
 ||thamesvalleytraining.ac.uk^$dnstype=AAAA
 ||thanet.ac.uk^$dnstype=AAAA
@@ -31459,6 +31491,7 @@
 ||tokenplus.app^$dnstype=AAAA
 ||tokyo-247.com^$dnstype=AAAA
 ||tokyo-hot.com^$dnstype=AAAA
+||tokyo-np.co.jp^$dnstype=AAAA
 ||tokyo-porn-tube.com^$dnstype=AAAA
 ||tokyo-sports.co.jp^$dnstype=AAAA
 ||tokyo-tosho.net^$dnstype=AAAA
@@ -32166,6 +32199,7 @@
 ||tx.me^$dnstype=AAAA
 ||tx5254.com^$dnstype=AAAA
 ||tx5ptbp7.com^$dnstype=AAAA
+||txbiz.tv-tokyo.co.jp^$dnstype=AAAA
 ||txcloud.net^$dnstype=AAAA
 ||txdirectv.com^$dnstype=AAAA
 ||txmblr.com^$dnstype=AAAA
