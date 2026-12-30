@@ -1148,10 +1148,13 @@
 ||adrc-e.ac.uk^$dnstype=AAAA
 ||adrn.ac.uk^$dnstype=AAAA
 ||ads-api.duolingo.com^$dnstype=AAAA
+||ads-api.tiktok.com^$dnstype=AAAA
 ||ads-pixiv.net^$dnstype=AAAA
+||ads-sg.tiktok.com^$dnstype=AAAA
 ||ads-twitter.com^$dnstype=AAAA
 ||ads.ac.uk^$dnstype=AAAA
 ||ads.sber.ru^$dnstype=AAAA
+||ads.tiktok.com^$dnstype=AAAA
 ||ads.viqeo.tv^$dnstype=AAAA
 ||ads.yahoo.com^$dnstype=AAAA
 ||ads.yandex^$dnstype=AAAA
@@ -2102,6 +2105,7 @@
 ||analtime.org^$dnstype=AAAA
 ||analvids.com^$dnstype=AAAA
 ||analytics-alv.google.com^$dnstype=AAAA
+||analytics-sg.tiktok.com^$dnstype=AAAA
 ||analytics.cloud.unity3d.com^$dnstype=AAAA
 ||analytics.facebook.com^$dnstype=AAAA
 ||analytics.tiktok.com^$dnstype=AAAA
@@ -2709,6 +2713,7 @@
 ||applezh.com^$dnstype=AAAA
 ||applf.com^$dnstype=AAAA
 ||applfe.com^$dnstype=AAAA
+||applicationinsights.azure.com^$dnstype=AAAA
 ||applicationinsights.io^$dnstype=AAAA
 ||applicationinsights.net^$dnstype=AAAA
 ||applle.com^$dnstype=AAAA
@@ -16696,7 +16701,6 @@
 ||imzog.com^$dnstype=AAAA
 ||in-bank.ru^$dnstype=AAAA
 ||in-disguise.com^$dnstype=AAAA
-||in.applicationinsights.azure.com^$dnstype=AAAA
 ||in.com^$dnstype=AAAA
 ||in99.org^$dnstype=AAAA
 ||inaporn.com^$dnstype=AAAA
@@ -16900,6 +16904,7 @@
 ||institutionofelectronics.ac.uk^$dnstype=AAAA
 ||instructables.com^$dnstype=AAAA
 ||insuyo.xyz^$dnstype=AAAA
+||int-azure-api.net^$dnstype=AAAA
 ||intagram.com^$dnstype=AAAA
 ||intagrm.com^$dnstype=AAAA
 ||intarch.ac.uk^$dnstype=AAAA
@@ -22168,6 +22173,7 @@
 ||nan-net.com^$dnstype=AAAA
 ||nandazhan.com^$dnstype=AAAA
 ||nanhuyt.com^$dnstype=AAAA
+||nano.org^$dnstype=AAAA
 ||nanocmos.ac.uk^$dnstype=AAAA
 ||nanonamad.com^$dnstype=AAAA
 ||nanopool.org^$dnstype=AAAA
@@ -26828,6 +26834,7 @@
 ||registerhulu.com^$dnstype=AAAA
 ||registeridm.com^$dnstype=AAAA
 ||registry.google^$dnstype=AAAA
+||regprivate.ru^$dnstype=AAAA
 ||reid-kerr.ac.uk^$dnstype=AAAA
 ||reidkerr.ac.uk^$dnstype=AAAA
 ||reigate.ac.uk^$dnstype=AAAA
@@ -32730,6 +32737,7 @@
 ||utcnist3.colorado.edu^$dnstype=AAAA
 ||utcreading.ac.uk^$dnstype=AAAA
 ||utdstc.com^$dnstype=AAAA
+||utopia.cool^$dnstype=AAAA
 ||utopianpal.com^$dnstype=AAAA
 ||uu-gg.com^$dnstype=AAAA
 ||uug22.com^$dnstype=AAAA
@@ -33553,6 +33561,7 @@
 ||vmwxw.com^$dnstype=AAAA
 ||vn.hao123.com^$dnstype=AAAA
 ||vnanchoi.ca^$dnstype=AAAA
+||vneshtbank.ru^$dnstype=AAAA
 ||vnet.link^$dnstype=AAAA
 ||vnware.net^$dnstype=AAAA
 ||vo.live^$dnstype=AAAA
@@ -34557,6 +34566,7 @@
 ||winchester.ac.uk^$dnstype=AAAA
 ||wincoll.ac.uk^$dnstype=AAAA
 ||windows-int.net^$dnstype=AAAA
+||windows-ppe.net^$dnstype=AAAA
 ||windows.nl^$dnstype=AAAA
 ||windows8.hk^$dnstype=AAAA
 ||windowsazure.com^$dnstype=AAAA
