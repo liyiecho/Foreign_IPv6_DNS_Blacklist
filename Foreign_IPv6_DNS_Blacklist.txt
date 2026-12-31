@@ -1161,6 +1161,7 @@
 ||ads.yandex.ru^$dnstype=AAAA
 ||ads.youtube.com^$dnstype=AAAA
 ||adsadvisor.io^$dnstype=AAAA
+||adsbygoogle.com^$dnstype=AAAA
 ||adsense.com^$dnstype=AAAA
 ||adsensecustomsearchads.com^$dnstype=AAAA
 ||adsenseformobileapps.com^$dnstype=AAAA
@@ -4951,6 +4952,7 @@
 ||blws.ac.uk^$dnstype=AAAA
 ||blylq.buzz^$dnstype=AAAA
 ||blz-contentstack.com^$dnstype=AAAA
+||blzstatic.com^$dnstype=AAAA
 ||bm-bank.ru^$dnstype=AAAA
 ||bm14.ac.uk^$dnstype=AAAA
 ||bmac.ac.uk^$dnstype=AAAA
@@ -23487,6 +23489,7 @@
 ||nudelive.com^$dnstype=AAAA
 ||nudematurewomenpics.com^$dnstype=AAAA
 ||nudemilfporn.com^$dnstype=AAAA
+||nudeov.com^$dnstype=AAAA
 ||nudes7.com^$dnstype=AAAA
 ||nudespree.com^$dnstype=AAAA
 ||nudeteen.org^$dnstype=AAAA
@@ -25994,6 +25997,7 @@
 ||prostudiobeatscybersale.com^$dnstype=AAAA
 ||proteus.ac.uk^$dnstype=AAAA
 ||prothots.com^$dnstype=AAAA
+||protobuf.dev^$dnstype=AAAA
 ||proton.me^$dnstype=AAAA
 ||protondb.com^$dnstype=AAAA
 ||protonmail.ch^$dnstype=AAAA
@@ -27886,6 +27890,7 @@
 ||screw-my-wife.com^$dnstype=AAAA
 ||scri.ac.uk^$dnstype=AAAA
 ||scribd.com^$dnstype=AAAA
+||scriptcat.org^$dnstype=AAAA
 ||scripts-for-ucoz.ru^$dnstype=AAAA
 ||scriptspot.com^$dnstype=AAAA
 ||scrolla.ac.uk^$dnstype=AAAA
@@ -31405,6 +31410,7 @@
 ||tmdb.org^$dnstype=AAAA
 ||tmdfish.com^$dnstype=AAAA
 ||tmei-taoyuan.com^$dnstype=AAAA
+||tmgm.com^$dnstype=AAAA
 ||tmi.me^$dnstype=AAAA
 ||tmiaf.ru^$dnstype=AAAA
 ||tmimgcdn.com^$dnstype=AAAA
@@ -33910,6 +33916,7 @@
 ||vtb.ru^$dnstype=AAAA
 ||vtbbo.ru^$dnstype=AAAA
 ||vtbglobalperspectives.com^$dnstype=AAAA
+||vtmarkets.com^$dnstype=AAAA
 ||vtrahe.page^$dnstype=AAAA
 ||vtri.ac.uk^$dnstype=AAAA
 ||vts.ac.uk^$dnstype=AAAA
