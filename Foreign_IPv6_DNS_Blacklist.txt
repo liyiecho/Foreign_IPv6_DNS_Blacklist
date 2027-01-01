@@ -20643,7 +20643,6 @@
 ||mickybells.com^$dnstype=AAAA
 ||micoach.com^$dnstype=AAAA
 ||microad.co.jp^$dnstype=AAAA
-||microad.jp^$dnstype=AAAA
 ||microbit.org^$dnstype=AAAA
 ||microbusiness.ac.uk^$dnstype=AAAA
 ||microgravity.ac.uk^$dnstype=AAAA
@@ -31822,6 +31821,7 @@
 ||tsuradou.noonvob.com^$dnstype=AAAA
 ||tsyum.com^$dnstype=AAAA
 ||tt-rss.org^$dnstype=AAAA
+||tt.ru^$dnstype=AAAA
 ||tt1069.com^$dnstype=AAAA
 ||ttc.ac.uk^$dnstype=AAAA
 ||ttcdn-us.com^$dnstype=AAAA
